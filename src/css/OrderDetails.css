@@ -1,0 +1,86 @@
+/* OrderDetails.css */
+
+body {
+    background-color: #f9f9f9;
+}
+
+.OrderDetails-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1500px;
+    margin: auto;
+    background-color: #f9f9f9;
+}
+
+.OrderDetails-form {
+    flex: 2;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.OrderDetails-summary {
+    flex: 1;
+    background-color: white;
+    height: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .OrderDetails-container {
+        max-width: 1500px;
+        padding: 30px;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .OrderDetails-container {
+        max-width: 1200px;
+        padding: 25px;
+    }
+
+    .OrderDetails-summary {
+        height: 450px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .OrderDetails-container {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .OrderDetails-summary {
+        height: auto;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .OrderDetails-container {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .OrderDetails-summary {
+        height: auto;
+    }
+}

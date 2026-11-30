@@ -1,0 +1,58 @@
+/* BasketProductList.css */
+
+.BasketProductList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1300px;
+    margin: auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .BasketProductList {
+        gap: 25px;
+        padding: 25px;
+        max-width: 1400px;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .BasketProductList {
+        gap: 20px;
+        padding: 20px;
+        max-width: 1200px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .BasketProductList {
+        gap: 15px;
+        padding: 15px;
+        max-width: 700px;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .BasketProductList {
+        gap: 10px;
+        padding: 10px;
+        max-width: 100%;
+        border-radius: 8px;
+    }
+}

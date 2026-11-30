@@ -1,0 +1,114 @@
+/* DatabaseProductPreview.css */
+
+.databaseProductPreview-container {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1200px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.databaseProductPreview-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.databaseProductPreview-button {
+    display: inline-block;
+    padding: 20px 40px;
+    background-color: #ff5722;
+    color: white;
+    text-decoration: none;
+    font-size: 1.5em;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.databaseProductPreview-button:hover {
+    background-color: #e64a19;
+}
+
+.databaseProductPreview-container h1 {
+    margin-bottom: 20px;
+    color: #333;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group select {
+    width: 100%;
+    max-width: 300px;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.product-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.product-order {
+    margin-top: 40px;
+    text-align: center;
+}
+
+
+/* Laptop & big tablet */
+@media (max-width: 1440px) {
+    .databaseProductPreview-container {
+        max-width: 1000px;
+    }
+
+    .databaseProductPreview-button {
+        padding: 15px 30px;
+        font-size: 1.3em;
+    }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .databaseProductPreview-container {
+        max-width: 800px;
+        padding: 15px;
+    }
+
+    .databaseProductPreview-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Phone */
+@media (max-width: 768px) {
+    .databaseProductPreview-container {
+        max-width: 100%;
+        margin: 10px;
+        padding: 10px;
+    }
+
+    .databaseProductPreview-button {
+        width: 80%;
+        font-size: 1.1em;
+    }
+}

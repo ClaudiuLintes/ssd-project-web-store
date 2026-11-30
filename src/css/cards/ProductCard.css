@@ -1,0 +1,171 @@
+/* ProductCard.css */
+
+.product-main-card {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 510px;
+    width: 315px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.product-main-card a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.product-main-card:hover {
+    box-shadow: 0 0 15px 5px rgba(255, 87, 34, 0.7);
+}
+
+.product-main-image {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.product-main-title {
+    font-size: 1.2em;
+    margin: 10px 0;
+    color: #333;
+    line-height: 1.2;
+    height: 3em;
+}
+
+.product-main-old-price {
+    font-size: 1em;
+    color: gray;
+    text-decoration: line-through;
+    margin-bottom: 5px;
+}
+
+.product-main-price {
+    font-size: 1em;
+    color: #ff5722;
+    margin: 5px 0;
+}
+
+.product-main-stock {
+    font-size: 0.9em;
+    margin: 5px 0;
+}
+
+.product-main-stock.in-stock {
+    color: green;
+}
+
+.product-main-stock.out-of-stock {
+    color: red;
+}
+
+.product-main-add-to-cart-button {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    margin-top: auto;
+}
+
+.product-main-add-to-cart-button:hover {
+    background-color: #e64a19;
+}
+
+.product-main-add-to-cart-button.disabled {
+    background-color: #cccccc;
+    color: #666666;
+    cursor: not-allowed;
+}
+
+.product-main-add-to-cart-button.disabled:hover {
+    background-color: #aaaaaa;
+}
+
+/* PC */
+
+@media (min-width: 1821px) {
+    .product-main-card {
+        width: 300px;
+        height: 510px;
+    }
+}
+
+
+/* PC Normal */
+
+@media (min-width: 1440px) and (max-width: 1820px) {
+    .product-main-card {
+        width: 360px;
+        height: 540px;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .product-main-card {
+        width: 290px;
+        height: 490px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .product-main-card {
+        width: 250px;
+        height: 460px;
+    }
+
+    .product-main-title {
+        font-size: 1.1em;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .product-main-card {
+        width: 200px;
+        height: 368px;
+    }
+
+    .product-main-add-to-cart-button {
+        width: 100%;
+    }
+
+    .product-main-title {
+        font-size: 1em;
+    }
+}
+
+/* Really Small Phones */
+
+@media (max-width: 389px) {
+    .product-main-card {
+        width: 180px;
+        height: 351px;
+    }
+
+    .product-main-add-to-cart-button {
+        width: 100%;
+    }
+
+    .product-main-title {
+        font-size: 1em;
+    }
+}

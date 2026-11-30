@@ -1,0 +1,96 @@
+/* OrderInfo.css */
+
+.orderInfo-container {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.orderInfo-details {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.orderInfo-item {
+    margin-bottom: 10px;
+}
+
+.orderInfo-item h3 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.orderInfo-item p {
+    font-size: 16px;
+    color: #666;
+}
+
+.orderInfo-shipping,
+.orderInfo-discount,
+.orderInfo-cost,
+.orderInfo-total {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.orderInfo-shipping h3,
+.orderInfo-discount h3,
+.orderInfo-cost h3,
+.orderInfo-total h3 {
+    color: #333;
+}
+
+.orderInfo-shipping p,
+.orderInfo-discount p,
+.orderInfo-cost p,
+.orderInfo-total p {
+    font-size: 18px;
+    color: #ff5722;
+    font-weight: bold;
+}
+
+/* Laptop & big tablet */
+@media (max-width: 1440px) {
+    .orderInfo-container {
+        max-width: 1000px;
+        margin: 0 auto 20px auto;
+    }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .orderInfo-container {
+        padding: 15px;
+    }
+
+    .orderInfo-shipping,
+    .orderInfo-discount,
+    .orderInfo-cost,
+    .orderInfo-total {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Phone */
+@media (max-width: 768px) {
+    .orderInfo-container {
+        padding: 10px;
+    }
+
+    .orderInfo-item p {
+        font-size: 15px;
+    }
+
+    .orderInfo-shipping p,
+    .orderInfo-discount p,
+    .orderInfo-cost p,
+    .orderInfo-total p {
+        font-size: 16px;
+    }
+}

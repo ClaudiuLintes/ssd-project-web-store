@@ -1,0 +1,69 @@
+/* OrdersPage.css */
+
+body {
+    background-color: #f9f9f9;
+}
+
+.ordersPage-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+    background-color: #f9f9f9;
+}
+
+.ordersPage-card {
+    flex: 1;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .ordersPage-card {
+        padding: 25px;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .ordersPage-card {
+        padding: 20px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .ordersPage-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .ordersPage-card {
+        padding: 18px;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .ordersPage-container {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .ordersPage-card {
+        padding: 15px;
+    }
+}

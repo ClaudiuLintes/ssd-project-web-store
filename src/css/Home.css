@@ -1,0 +1,78 @@
+/* Home.css */
+
+/* Default */
+
+.Home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+.Home-card {
+    width: 90%;
+    max-width: 1366px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+.Home-card .container__slider {
+    overflow: hidden;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .Home-card {
+        max-width: 1366px;
+        padding: 24px;
+        margin: 60px auto;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .Home-card {
+        max-width: 1100px;
+        padding: 18px;
+        margin: 40px auto;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .Home {
+        padding: 10px;
+    }
+
+    .Home-card {
+        max-width: 700px;
+        padding: 15px;
+        margin: 30px auto;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .Home {
+        padding: 5px;
+    }
+
+    .Home-card {
+        width: 95%;
+        max-width: 400px;
+        padding: 12px;
+        margin: 20px auto;
+    }
+}

@@ -1,0 +1,167 @@
+/* DatabaseProductsPage.css */
+
+.databaseProductsPage-container {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1200px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.databaseProductsPage-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.databaseProductsPage-button {
+    display: inline-block;
+    padding: 20px 40px;
+    background-color: #ff5722;
+    color: white;
+    text-decoration: none;
+    font-size: 1.5em;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.databaseProductsPage-button:hover {
+    background-color: #e64a19;
+}
+
+.databaseProductsPage-container h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.databaseProductsPage-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.databaseProductsPage-table th,
+.databaseProductsPage-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    width: 12.5%;
+}
+
+.databaseProductsPage-table th {
+    cursor: pointer;
+    background-color: #f4f4f4;
+}
+
+.databaseProductsPage-table th:hover {
+    background-color: #ddd;
+}
+
+.databaseProductsPage-current-price {
+    color: #ff5722;
+}
+
+.databaseProductsPage-old-price {
+    color: gray;
+}
+
+.databaseProductsPage-current-price:hover,
+.databaseProductsPage-old-price:hover {
+    color: #e64a19;
+    text-decoration: underline;
+}
+
+.product-image {
+    max-width: 100px;
+    max-height: 100px;
+    border-radius: 5px;
+}
+
+.product-stock.in-stock {
+    color: green;
+}
+
+.product-stock.out-of-stock {
+    color: red;
+}
+
+.product-stock:hover {
+    text-decoration: underline;
+}
+
+
+/* Laptop & big tablet */
+@media (max-width: 1440px) {
+    .databaseProductsPage-container {
+        max-width: 1000px;
+    }
+
+    .databaseProductsPage-button {
+        padding: 15px 30px;
+        font-size: 1.3em;
+    }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .databaseProductsPage-container {
+        max-width: 800px;
+        padding: 15px;
+    }
+
+    .databaseProductsPage-buttons {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.5em;
+    }
+
+    .databaseProductsPage-button {
+        width: 90%;
+        font-size: 1.5em;
+    }
+
+    .databaseProductsPage-table th,
+    .databaseProductsPage-table td {
+        font-size: 0.9em;
+        padding: 8px;
+    }
+}
+
+/* Phone */
+@media (max-width: 768px) {
+    .databaseProductsPage-container {
+        max-width: 90%;
+        margin: 10px;
+        padding: 10px;
+    }
+
+    .databaseProductsPage-buttons {
+        width: 60%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .databaseProductsPage-button {
+        width: 90%;
+        font-size: 1.1em;
+    }
+
+    .databaseProductsPage-table {
+        font-size: 0.8em;
+    }
+
+    .databaseProductsPage-table th,
+    .databaseProductsPage-table td {
+        font-size: 0.5em;
+        font-weight: 700;
+        padding: 4px;
+    }
+}

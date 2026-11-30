@@ -1,0 +1,136 @@
+/* Contact.css */
+
+.contact-page {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.contact-page h1 {
+    color: #ff5722;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.contact-page h2 {
+    color: #252525;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.description {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.description p {
+    font-size: 19px;
+}
+
+.store-hours {
+    margin-bottom: 30px;
+}
+
+.store-hours ul {
+    list-style: none;
+    padding: 0;
+}
+
+.store-hours ul li {
+    background: #f7f7f7;
+    padding: 10px;
+    border: 0px solid #ddd;
+    margin-bottom: 7px;
+    border-radius: 100px;
+}
+
+.contact-details {
+    margin-bottom: 30px;
+}
+
+.contact-details p,
+.contact-details ul {
+    margin-bottom: 10px;
+}
+
+.contact-details ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-details ul li {
+    background: #f7f7f7;
+    padding: 10px;
+    border: 0px solid #ddd;
+    margin-bottom: 5px;
+    border-radius: 100px;
+}
+
+.additional-info {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.additional-info a {
+    color: #ff5722;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.additional-info a:hover {
+    color: #d0641b;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .contact-page {
+        padding: 30px;
+    }
+
+    .description p {
+        font-size: 20px;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .contact-page {
+        padding: 25px;
+    }
+
+    .description p {
+        font-size: 19px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .contact-page {
+        padding: 20px;
+    }
+
+    .description p {
+        font-size: 18px;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .contact-page {
+        padding: 15px;
+    }
+
+    .description p {
+        font-size: 16px;
+    }
+}

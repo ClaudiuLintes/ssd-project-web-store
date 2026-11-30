@@ -1,0 +1,127 @@
+/* RegisterPage.css */
+
+.registerPage-container {
+    display: flex;
+    justify-content: top;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.registerPage-card {
+    margin-top: 50px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+.registerPage-card h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.registerPage-form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.registerPage-form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.registerPage-form-group input {
+    width: 95.5%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.registerPage-registerPage-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.registerPage-button:hover {
+    background-color: #e64a19;
+}
+
+.registerPage-login-prompt {
+    margin-top: 20px;
+}
+
+.registerPage-container a {
+    color: #ff5722;
+    text-decoration: none;
+}
+
+.registerPage-container a:hover {
+    color: #e64a19;
+    text-decoration: underline;
+}
+
+.registerPage-error-message {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .registerPage-card {
+        padding: 25px;
+        max-width: 450px;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .registerPage-card {
+        padding: 20px;
+        max-width: 400px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .registerPage-card {
+        padding: 18px;
+        max-width: 350px;
+    }
+
+    .registerPage-card h1 {
+        font-size: 1.6em;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .registerPage-card {
+        padding: 18px;
+        max-width: 300px;
+    }
+
+    .registerPage-card h1 {
+        font-size: 1.6em;
+    }
+}

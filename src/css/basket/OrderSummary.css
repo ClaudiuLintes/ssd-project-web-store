@@ -1,0 +1,76 @@
+/* OrderSummary.css */
+
+.OrderSummary {
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.OrderSummary h2 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    color: #333;
+}
+
+.OrderSummary p {
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+.order-free-shipping {
+    color: green;
+}
+
+.order-discounted-amount {
+    color: red;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .OrderSummary {
+        padding: 25px;
+        font-size: 1.1em;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .OrderSummary {
+        padding: 20px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .OrderSummary {
+        padding: 18px;
+    }
+
+    .OrderSummary h2 {
+        font-size: 1.4em;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .OrderSummary {
+        padding: 15px;
+        font-size: 0.95em;
+    }
+
+    .OrderSummary h2 {
+        font-size: 1.3em;
+    }
+}

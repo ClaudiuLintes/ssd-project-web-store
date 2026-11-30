@@ -1,0 +1,182 @@
+/* MainMenu.css */
+
+body,
+html {
+    margin: 0;
+    padding: 0;
+    width: 100;
+}
+
+.MainMenu-navbar {
+    background-color: #252525;
+    padding: 0px;
+}
+
+.MainMenu-navbar-menu {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.MainMenu-navbar-menu li {
+    margin: 0 0px;
+}
+
+.MainMenu-navbar-menu a {
+    display: inline-block;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 30px;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+}
+
+.MainMenu-navbar-logo {
+    height: 100px;
+}
+
+.MainMenu-searchbar {
+    padding: 13px 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 100px;
+    max-width: 800px;
+    min-width: 100px;
+    transition: box-shadow 0.3s ease;
+}
+
+.MainMenu-searchbar:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.MainMenu-spacer {
+    flex-grow: 0;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .MainMenu-searchbar {
+        width: 800px;
+        font-size: 16px;
+    }
+
+    .MainMenu-navbar-basket {
+        height: 100px;
+    }
+
+    .MainMenu-navbar-account {
+        height: 45px;
+        margin-top: 8px;
+    }
+
+    .MainMenu-navbar-database {
+        height: 44px;
+        margin-top: 5px;
+        margin-left: 20px;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .MainMenu-searchbar {
+        width: 450px;
+        font-size: 15px;
+    }
+
+    .MainMenu-navbar-logo {
+        height: 80px;
+        margin-top: 12px;
+    }
+
+    .MainMenu-navbar-basket {
+        height: 80px;
+        margin-top: 10px;
+    }
+
+    .MainMenu-navbar-account {
+        height: 35px;
+        margin-top: 16px;
+    }
+
+    .MainMenu-navbar-database {
+        height: 35px;
+        margin-top: 16px;
+        margin-left: 20px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .MainMenu-searchbar {
+        width: 275px;
+        font-size: 14px;
+    }
+
+    .MainMenu-navbar-logo {
+        height: 70px;
+        margin-top: 12px;
+    }
+
+    .MainMenu-navbar-basket {
+        height: 70px;
+        margin-top: 10px;
+    }
+
+    .MainMenu-navbar-account {
+        height: 30px;
+        margin-top: 16px;
+    }
+
+    .MainMenu-navbar-database {
+        height: 30px;
+        margin-top: 16px;
+        margin-left: 15px;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .MainMenu-navbar-menu a {
+        padding: 0px;
+    }
+
+    .MainMenu-searchbar {
+        height: 5px;
+        width: 150px;
+        font-size: 14px;
+    }
+
+    .MainMenu-navbar-logo {
+        height: 30px;
+        margin-top: 12px;
+    }
+
+    .MainMenu-navbar-basket {
+        height: 50px;
+        margin-top: 10px;
+    }
+
+    .MainMenu-navbar-account {
+        height: 23px;
+        margin-top: 16px;
+    }
+
+    .MainMenu-navbar-database {
+        height: 20px;
+        margin-top: 16px;
+        margin-left: 13px;
+    }
+}

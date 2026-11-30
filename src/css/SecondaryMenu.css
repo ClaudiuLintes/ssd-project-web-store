@@ -1,0 +1,137 @@
+/* SecondaryMenu.css */
+
+.SecondaryMenu-navbar {
+    background-color: #ff5722;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.SecondaryMenu-navbar-menu {
+    list-style-type: none;
+    display: flex;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+}
+
+.SecondaryMenu-navbar-menu li {
+    position: relative;
+    margin: 0 0px;
+}
+
+.SecondaryMenu-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ff5722;
+    border-radius: 0px;
+    list-style-type: none;
+    margin: 0;
+    width: 100%;
+    padding: 0;
+    display: none;
+}
+
+.SecondaryMenu-navbar-menu a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    padding: 10px 30px;
+    transition: background-color 0.3s ease;
+    border-radius: 0px;
+}
+
+.SecondaryMenu-navbar-menu a:hover {
+    background-color: #e64a19;
+}
+
+.SecondaryMenu-navbar-menu li:hover .SecondaryMenu-dropdown-menu {
+    display: block;
+}
+
+.SecondaryMenu-dropdown-menu li {
+    margin: 0;
+}
+
+.SecondaryMenu-dropdown-menu a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.SecondaryMenu-dropdown-menu a:hover {
+    background-color: #e64a19;
+}
+
+.SecondaryMenu-SpecialDealsText-Mobile {
+    display: none;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .SecondaryMenu-navbar-menu a {
+        font-size: 30px;
+    }
+
+    .SecondaryMenu-dropdown-menu a {
+        font-size: 18px;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .SecondaryMenu-navbar-menu a {
+        font-size: 26px;
+    }
+
+    .SecondaryMenu-dropdown-menu a {
+        font-size: 16px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .SecondaryMenu-navbar-menu a {
+        font-size: 22px;
+        padding: 8px 20px;
+    }
+
+    .SecondaryMenu-dropdown-menu a {
+        font-size: 16px;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .SecondaryMenu-navbar-menu {
+        gap: 10px;
+    }
+
+    .SecondaryMenu-navbar-menu a {
+        font-size: 18px;
+        padding: 6px 15px;
+    }
+
+    .SecondaryMenu-dropdown-menu a {
+        font-size: 16px;
+    }
+
+    .SecondaryMenu-SpecialDealsText-Full {
+        display: none;
+    }
+
+    .SecondaryMenu-SpecialDealsText-Mobile {
+        display: inline;
+    }
+}

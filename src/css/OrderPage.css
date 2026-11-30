@@ -1,0 +1,82 @@
+/* OrderPage.css */
+
+body {
+    background-color: #f9f9f9;
+}
+
+.orderPage-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+    background-color: #f9f9f9;
+}
+
+.orderPage-container h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.orderPage-container h2 {
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .orderPage-container {
+        padding: 30px;
+    }
+
+    .orderPage-container h1 {
+        font-size: 2em;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .orderPage-container {
+        padding: 25px;
+    }
+
+    .orderPage-container h1 {
+        font-size: 1.8em;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .orderPage-container {
+        padding: 20px;
+    }
+
+    .orderPage-container h1 {
+        font-size: 1.6em;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .orderPage-container {
+        padding: 15px;
+    }
+
+    .orderPage-container h1 {
+        font-size: 1.4em;
+    }
+
+    .orderPage-container h2 {
+        font-size: 1.2em;
+    }
+}

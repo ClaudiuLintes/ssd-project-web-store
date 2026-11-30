@@ -1,0 +1,96 @@
+/* Info.css */
+
+.info-page {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.info-page h1,
+.info-page h2 {
+    color: #ff5722;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.info-page h3 {
+    margin-top: 20px;
+    color: #252525;
+}
+
+.info-page p {
+    font-size: 16px;
+}
+
+.info-page ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.info-page ul li {
+    background: #f7f7f7;
+    padding: 10px;
+    border: 0px solid #ddd;
+    margin-bottom: 5px;
+    border-radius: 100px;
+}
+
+.info-page a {
+    color: #ff5722;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+
+/* PC */
+
+@media (min-width: 1440px) {
+    .info-page {
+        padding: 30px;
+    }
+
+    .info-page p {
+        font-size: 17px;
+    }
+}
+
+
+/* Laptop */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .info-page {
+        padding: 25px;
+    }
+
+    .info-page p {
+        font-size: 16px;
+    }
+}
+
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .info-page {
+        padding: 20px;
+    }
+
+    .info-page p {
+        font-size: 15px;
+    }
+}
+
+
+/* Phone */
+
+@media (max-width: 767px) {
+    .info-page {
+        padding: 15px;
+    }
+
+    .info-page p {
+        font-size: 14px;
+    }
+}
